@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rakshanamani/leetcodeProblems/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/rakshanamani/leetcodeProblems/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rakshanamani/leetcodeProblems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/rakshanamani/leetcodeProblems/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rakshanamani/leetcodeProblems/tree/master/1480-running-sum-of-1d-array) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rakshanamani/leetcodeProblems/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/rakshanamani/leetcodeProblems/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/rakshanamani/leetcodeProblems/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rakshanamani/leetcodeProblems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/rakshanamani/leetcodeProblems/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
