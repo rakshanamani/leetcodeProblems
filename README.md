@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/rakshanamani/leetcodeProblems/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/rakshanamani/leetcodeProblems/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/rakshanamani/leetcodeProblems/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rakshanamani/leetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/rakshanamani/leetcodeProblems/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rakshanamani/leetcodeProblems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/rakshanamani/leetcodeProblems/tree/master/0066-plus-one) |
 | [1512-number-of-good-pairs](https://github.com/rakshanamani/leetcodeProblems/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
