@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/rakshanamani/leetcodeProblems/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/rakshanamani/leetcodeProblems/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/rakshanamani/leetcodeProblems/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rakshanamani/leetcodeProblems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/rakshanamani/leetcodeProblems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rakshanamani/leetcodeProblems/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rakshanamani/leetcodeProblems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rakshanamani/leetcodeProblems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Sorting
 |  |
